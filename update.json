@@ -1,0 +1,592 @@
+{
+  "version": "1.4.0",
+  "buildId": "35f4c9484573",
+  "generatedAt": "2027-01-02T14:55:51.665Z",
+  "files": [
+    {
+      "path": "assets/ArcadeRun-D8Irp2QM.js",
+      "size": 2029,
+      "sha256": "57a5be9193645f56c6e750412484e4c527dcccf3c1aa13fcb558284a49b19155"
+    },
+    {
+      "path": "assets/index-BAyqnGDg.js",
+      "size": 363789,
+      "sha256": "961de18c1b27170ac2c005444fa6ed43602145e09ad5142b5c4a510b21c92f03"
+    },
+    {
+      "path": "assets/index-Ck3YVcJ9.css",
+      "size": 41636,
+      "sha256": "cc8dc8f1ef33e49660f961dba27a59993913ae8198bf411d1851142b036c5342"
+    },
+    {
+      "path": "assets/saira-0-52KPIsOu.woff2",
+      "size": 29928,
+      "sha256": "135018474ecb97d70731af0579b34f898467842dfeda72f29f76b3020863e1bc"
+    },
+    {
+      "path": "assets/saira-1-CqU2kHDy.woff2",
+      "size": 77368,
+      "sha256": "e8d32154d5710a3006dbdf64cf2578a74e79360f678206befb7f4bccaad65df1"
+    },
+    {
+      "path": "assets/saira-2-wJlFlYW8.woff2",
+      "size": 116240,
+      "sha256": "ff62faec90bbc6ca908b86dceab910a9283814787b38f8d288f05d43facae4ec"
+    },
+    {
+      "path": "assets/saira-3-X2eA-qfZ.woff2",
+      "size": 98912,
+      "sha256": "d5f1ee1ce85a2f6611d76bcd98738132f4706b099dc167f02c2093a1ec5eb975"
+    },
+    {
+      "path": "assets/saira-4-Dabr_kLY.woff2",
+      "size": 26800,
+      "sha256": "11ba665a57d8a63ad9b96033c7751d411863afd492fc95b341715e82116cf9ec"
+    },
+    {
+      "path": "assets/saira-5-3Ba4ICIc.woff2",
+      "size": 67188,
+      "sha256": "b2494ed8940883147aeb981ef31dee4b00b366daefc2cc4e2ac5720ce44879a8"
+    },
+    {
+      "path": "assets/VersusCard-_S8OyArv.js",
+      "size": 609303,
+      "sha256": "7c17064a69825462f4c96557fa00ea632f4875a5aa52b7c06bbe96f2e342802d"
+    },
+    {
+      "path": "assets/VersusRun-B6hYOTBm.js",
+      "size": 1207,
+      "sha256": "57ffdc1e1c9705fe0079a0a354edfce8330498f7f96f592cdf2169afc51b20eb"
+    },
+    {
+      "path": "audio/beats/azhdar.mp3",
+      "size": 2893343,
+      "sha256": "006be3310cb9a2612384b99d8087035904eaad45f285a4f74170ff7ec6ca7f81"
+    },
+    {
+      "path": "audio/beats/dandara.mp3",
+      "size": 1708803,
+      "sha256": "0b77686be084a1f6add6b3835bf8895a5850acf4c6365cd997332a4b3589c22f"
+    },
+    {
+      "path": "audio/beats/duke.mp3",
+      "size": 1753256,
+      "sha256": "f3f9797b6eb305ca365f64e65ed8617780e7f495d012a191128a33c48c228370"
+    },
+    {
+      "path": "audio/beats/kaido.mp3",
+      "size": 4033222,
+      "sha256": "9fd1c9a97740411e7dcaebdc9af17ab017cf070a82089a48503765a24b7bedf4"
+    },
+    {
+      "path": "audio/beats/lin.mp3",
+      "size": 2192194,
+      "sha256": "f461db3518cd8e06901f962622101a1ead3088146f075c433a797686533f27d9"
+    },
+    {
+      "path": "audio/beats/rustam.mp3",
+      "size": 3392782,
+      "sha256": "d07b4c1489cf29ef4de8fb1c3e827b627c6fa739a756673c6e6ded73f5ea1446"
+    },
+    {
+      "path": "audio/beats/sora.mp3",
+      "size": 2263307,
+      "sha256": "df87e826f113f3fc425b24fc85361e1f5866045eb44f06096ea64b792a362389"
+    },
+    {
+      "path": "favicon.svg",
+      "size": 180,
+      "sha256": "6397e9d1c9a5417ff5f8186e5bacf45591696e295a6d1b10432a28ea5dc49676"
+    },
+    {
+      "path": "icons/icon-128.png",
+      "size": 28725,
+      "sha256": "5bdd05713e4e21077ece26d7cc95cbe772fdbf0602d73018be0bc5b970e1d2bd"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "size": 61335,
+      "sha256": "9316083120d78e65558da8c4b9721d74c841c39fe3f18aba8d2c9f5719f5d7ee"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "size": 390163,
+      "sha256": "8a57e2bf42866b61b6321e40d251f4b7c3530925c1d78afa839718735441bd83"
+    },
+    {
+      "path": "images/fighters/azhdar.jpg",
+      "size": 265614,
+      "sha256": "e69e811f8df02d42a432dcf93b9bd6fb11490d071fbd44351087680b94c5d038"
+    },
+    {
+      "path": "images/fighters/dandara.jpg",
+      "size": 222003,
+      "sha256": "e5f2251e00580d3b151892da7f98d691a49b2dfb84391da24b7d7ae2c86f01a9"
+    },
+    {
+      "path": "images/fighters/duke.jpg",
+      "size": 231222,
+      "sha256": "d9ee0cbce3f530db28c4bc9cb09b3960d2b812f025a21734bb4ec1b024cdf136"
+    },
+    {
+      "path": "images/fighters/kaido.jpg",
+      "size": 241993,
+      "sha256": "8e6cd8c63e533817e318bfb9500e691b48396f9e4988a4476d226a5cde9f6cc9"
+    },
+    {
+      "path": "images/fighters/lin.jpg",
+      "size": 194489,
+      "sha256": "ad5ccfafc9418f559465c273c8ee02410ded4916b4e5598b4d03da5a5de397db"
+    },
+    {
+      "path": "images/fighters/rustam.jpg",
+      "size": 259796,
+      "sha256": "5b435d21f05aded6493c63216cfb4074fee6aa7139a03e7919489f1f50956add"
+    },
+    {
+      "path": "images/fighters/sheru.jpg",
+      "size": 259139,
+      "sha256": "2b613e485628c0075cf685bc031ba61a6068e6621ce21e58d958794877a35f42"
+    },
+    {
+      "path": "images/fighters/sora.jpg",
+      "size": 297969,
+      "sha256": "8c85cb2edb2d47158e840a2eb1bc79d3e7ff200d2d507c1667a23f986f9724c4"
+    },
+    {
+      "path": "images/hero.jpg",
+      "size": 189609,
+      "sha256": "fb4a26b7726d1b88ca2103d9d2e946c2820d40e2eca9c7c40ea521ee92eb29da"
+    },
+    {
+      "path": "index.html",
+      "size": 796,
+      "sha256": "9e6381aec72b7bf58336c184b9127d1e687271a4d730257d6e53f980d2c670f6"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size": 460,
+      "sha256": "b5ee9809c5d07b411c729c7116bebb53ab46625eb6581addefd90fed8b6c4856"
+    },
+    {
+      "path": "models/azhdar.bin",
+      "size": 1535172,
+      "sha256": "e5b534ce2a54e50f9b58c8b31cf9c24c3193bcaea76447ed10b63ee6403d269b"
+    },
+    {
+      "path": "models/dandara.bin",
+      "size": 1197442,
+      "sha256": "a03a9f5ffdcffdbe3077d3a34d025e72a6e4d7bd82948ec6c35571c55f9df46a"
+    },
+    {
+      "path": "models/kaido.bin",
+      "size": 1378464,
+      "sha256": "0b2214a0f5831fd24f8ca0b3dd94638c1246dcf7c3e0d054018a9f7715977374"
+    },
+    {
+      "path": "models/lin.bin",
+      "size": 1287646,
+      "sha256": "4eac2f3762cd0ec1ed9474752404d4b01ca7cbe15daf26c43af768e2446ae9b7"
+    },
+    {
+      "path": "models/rustam.bin",
+      "size": 2042400,
+      "sha256": "87d16a678f965c686f4c2d188362583fa4cb67dfc2e609049adaa0c6c0e9c951"
+    },
+    {
+      "path": "models/sora.bin",
+      "size": 1338104,
+      "sha256": "e1dd79d55f85eeabdc472e940e93c8bc2c2adadbc42f48c009bc8b1dfe3809f6"
+    },
+    {
+      "path": "sounds/hits.mp3",
+      "size": 599771,
+      "sha256": "cb43a305b5d9fd87424bf6cb6c63f2424f4c6156b8714b4d5bbe38aa3b8fcc7c"
+    },
+    {
+      "path": "sounds/swing-0.wav",
+      "size": 34138,
+      "sha256": "9a15c881345c1ce1c39cc31f52f081c8c4dc81fa41111e0079400f39d3ba0e45"
+    },
+    {
+      "path": "sounds/swing-1.wav",
+      "size": 26136,
+      "sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d"
+    },
+    {
+      "path": "sounds/swing-2.wav",
+      "size": 34414,
+      "sha256": "4db41f2d2f97caf94627be05ff2870217fecc86534cf30f2aab413b847a0d50a"
+    },
+    {
+      "path": "sounds/swing-3.wav",
+      "size": 41456,
+      "sha256": "113a3709ad889ad2fcf38eaceaf4eb9d67ffe1e96713fed93a6f0aed08769980"
+    },
+    {
+      "path": "sounds/swing-4.wav",
+      "size": 28346,
+      "sha256": "9e81d548d8215fbb36f7a41b5771d4b52c2fd02fbb9b5ff9a4c65118fd88ee4d"
+    },
+    {
+      "path": "sounds/swing-5.wav",
+      "size": 20892,
+      "sha256": "0513a86d428d9ed8601e93b8554580a5932c6c1a82d39d81a8f48883f1807a67"
+    },
+    {
+      "path": "sounds/swing-6.wav",
+      "size": 19516,
+      "sha256": "698230ba3fe05a68c18d68cd6b3a07fb98e6c1198bb1a4238592ee9912c02c77"
+    },
+    {
+      "path": "voices/azhdar-atk0.wav",
+      "size": 94456,
+      "sha256": "277ae60335eee8110e9f27d25f5ed92c636fcd0ae68b88941c7959d1830fbdf1"
+    },
+    {
+      "path": "voices/azhdar-atk1.wav",
+      "size": 114656,
+      "sha256": "520b5310f7acf3477c178c57097eef43654f2107adcd7132bff3f190ad458104"
+    },
+    {
+      "path": "voices/azhdar-atk2.wav",
+      "size": 112412,
+      "sha256": "6fc31ed86305d599ae2dc7237d656a665b3996f9099e33f6644126115f0e7a3e"
+    },
+    {
+      "path": "voices/azhdar-hurt0.wav",
+      "size": 59600,
+      "sha256": "3e01be2c632913dabe470773c3f9b307dc3c96ef9fd2dcc5e5eeb262d363154c"
+    },
+    {
+      "path": "voices/azhdar-hurt1.wav",
+      "size": 100560,
+      "sha256": "11fad373d213d9f1fcb5894a7879b47b57699a1ec7084a0fdf5d7ac7ec3b50ff"
+    },
+    {
+      "path": "voices/azhdar-hurt2.wav",
+      "size": 217296,
+      "sha256": "1375cad804d54970aa9589b812098cb49cf0b10cf7ee16a421b92a7cda2a9e43"
+    },
+    {
+      "path": "voices/azhdar-secret.wav",
+      "size": 178416,
+      "sha256": "9c9b037a6c9d35a7f05b838ade02d713d4d08d082ab3e4ab35a7cf54919bdd61"
+    },
+    {
+      "path": "voices/azhdar-super.wav",
+      "size": 368916,
+      "sha256": "bfa9c7d6e427a1f2e1c0050a1dfd5984cc901044582982c3045355bd16b2e01a"
+    },
+    {
+      "path": "voices/azhdar-win.wav",
+      "size": 465102,
+      "sha256": "c47017391d7a6c8eba308f30e67dd639c4c5e5d0bea1426eb2782804ee36bfc4"
+    },
+    {
+      "path": "voices/dandara-atk0.wav",
+      "size": 66934,
+      "sha256": "f75bb8866f02b7e9cf48106e1b4a7d7ff77e25cb25ae6056aac893c79f3dd7b5"
+    },
+    {
+      "path": "voices/dandara-atk1.wav",
+      "size": 69502,
+      "sha256": "a365d740e3cb60af96fead0c7b607663eff066af54032e2c572d39ce8a0d7ac7"
+    },
+    {
+      "path": "voices/dandara-atk2.wav",
+      "size": 59514,
+      "sha256": "90c9b321f42a6014deadb0a2cecd8f5f0fbfe43ba30854b795e985f9610d2d1e"
+    },
+    {
+      "path": "voices/dandara-hurt0.wav",
+      "size": 90336,
+      "sha256": "c3228b867728aeecc0ef37e0fe0ec7fca660822b8df2e4a2630774fb7336bf7c"
+    },
+    {
+      "path": "voices/dandara-hurt1.wav",
+      "size": 58092,
+      "sha256": "c9c583634a9ef13deeb5b7f7cd18f188e901e8fda7dc6e43d017a4b84274ad5c"
+    },
+    {
+      "path": "voices/dandara-hurt2.wav",
+      "size": 66940,
+      "sha256": "b7f92af3fb5234fbeaa862c715af14f39c10012b0f4d29d153aec86505a33168"
+    },
+    {
+      "path": "voices/dandara-secret.wav",
+      "size": 140838,
+      "sha256": "fb126cc07cd0fd276e52509f3478a76f9a12804319bb0165a68c7f1f6d4d355b"
+    },
+    {
+      "path": "voices/dandara-super.wav",
+      "size": 136842,
+      "sha256": "ed8b1e1bc871db781f9bce84dac958a49464efc699c7bd554b55d77052194479"
+    },
+    {
+      "path": "voices/dandara-win.wav",
+      "size": 83202,
+      "sha256": "a2a9b8f6c0975e532d0f5122de3cd30338d389e900a335f9b233c0d0d472ec19"
+    },
+    {
+      "path": "voices/duke-atk0.wav",
+      "size": 19888,
+      "sha256": "8c77333846f6f3e21d13e866177d76727148212f7b5b2c1c1e2aa6f071eaa629"
+    },
+    {
+      "path": "voices/duke-atk1.wav",
+      "size": 27386,
+      "sha256": "a36f67bbedce8ec780485ce5df89338e52fb5db3deaabac71fa5f36796a7b071"
+    },
+    {
+      "path": "voices/duke-atk2.wav",
+      "size": 19888,
+      "sha256": "8c77333846f6f3e21d13e866177d76727148212f7b5b2c1c1e2aa6f071eaa629"
+    },
+    {
+      "path": "voices/duke-hurt0.wav",
+      "size": 27386,
+      "sha256": "a36f67bbedce8ec780485ce5df89338e52fb5db3deaabac71fa5f36796a7b071"
+    },
+    {
+      "path": "voices/duke-hurt1.wav",
+      "size": 19888,
+      "sha256": "8c77333846f6f3e21d13e866177d76727148212f7b5b2c1c1e2aa6f071eaa629"
+    },
+    {
+      "path": "voices/duke-hurt2.wav",
+      "size": 27386,
+      "sha256": "a36f67bbedce8ec780485ce5df89338e52fb5db3deaabac71fa5f36796a7b071"
+    },
+    {
+      "path": "voices/duke-secret.wav",
+      "size": 81188,
+      "sha256": "32b69702d3a63acebb3fefbabd22d7586c776d2937bdaef96bee584f5eede7cc"
+    },
+    {
+      "path": "voices/duke-super.wav",
+      "size": 72808,
+      "sha256": "030972ae06f447025a53835c3e9d073db0a36d38b167f3ace920f9c913f92ebe"
+    },
+    {
+      "path": "voices/duke-win.wav",
+      "size": 36206,
+      "sha256": "ffb3240f1d6d6a44a94bcbfc7ed80365790888cdfdd5188b8e7945159abf472c"
+    },
+    {
+      "path": "voices/lin-atk0.wav",
+      "size": 51570,
+      "sha256": "5b92dd2b5fae403e3f6f8016379e29ca38c45e198136928ee4bd5adec8545a7f"
+    },
+    {
+      "path": "voices/lin-atk1.wav",
+      "size": 62350,
+      "sha256": "d364f6d691b3955f98eff8792092b4a66834b89bbb82aa37e3b082e51c2ce4db"
+    },
+    {
+      "path": "voices/lin-atk2.wav",
+      "size": 70626,
+      "sha256": "6b2046fdc221880374091f8a097fe23819d8f6b47a8ca8209ff4256c6735bb5a"
+    },
+    {
+      "path": "voices/lin-hurt0.wav",
+      "size": 82164,
+      "sha256": "91833836c0c6e9aba122a4d67a0e964353d9cf0bbfd64e14c7e0cc01c0a6d4f2"
+    },
+    {
+      "path": "voices/lin-hurt1.wav",
+      "size": 66368,
+      "sha256": "c9e7308db5c898e47fb11edd18497750b4b29991d3420762f14ebe327892c60c"
+    },
+    {
+      "path": "voices/lin-hurt2.wav",
+      "size": 67872,
+      "sha256": "e54849b73113ccfe2d6de66225c477d4ad34a7c4ec64e2ed09f73c50dd6724d9"
+    },
+    {
+      "path": "voices/lin-secret.wav",
+      "size": 115502,
+      "sha256": "fecd7bde48a8274d1c5023f53a657f553255cbd06e1a5258be2df48a34d9fa67"
+    },
+    {
+      "path": "voices/lin-super.wav",
+      "size": 125290,
+      "sha256": "19a02c91dbda596a1bd141299cde27d091580d72e7beaad4761e7ac7a3841687"
+    },
+    {
+      "path": "voices/lin-win.wav",
+      "size": 115510,
+      "sha256": "731dfa4d20c487286e05943615ed98f3e969ece42b03c68c0f593219d5a258a3"
+    },
+    {
+      "path": "voices/male-a.mp3",
+      "size": 128740,
+      "sha256": "5319102bbfa2576551ac9ae92094644143fb55f37139992da9f3f793deeefa9d"
+    },
+    {
+      "path": "voices/rustam-atk0.wav",
+      "size": 18566,
+      "sha256": "aaca8ca8665f10babd572075952d96ff0525146cdad4dd697330104676f30bb0"
+    },
+    {
+      "path": "voices/rustam-atk1.wav",
+      "size": 26504,
+      "sha256": "031a0620425c6152dad1dc445c193bb8bce559b0e7ed5ae73058db2cf64081f9"
+    },
+    {
+      "path": "voices/rustam-atk2.wav",
+      "size": 25180,
+      "sha256": "b96a2503aadb6b89f093a42095f45dc72c8843f3bd8cb4b975a432cedef807c4"
+    },
+    {
+      "path": "voices/rustam-hurt0.wav",
+      "size": 18566,
+      "sha256": "aaca8ca8665f10babd572075952d96ff0525146cdad4dd697330104676f30bb0"
+    },
+    {
+      "path": "voices/rustam-hurt1.wav",
+      "size": 26504,
+      "sha256": "031a0620425c6152dad1dc445c193bb8bce559b0e7ed5ae73058db2cf64081f9"
+    },
+    {
+      "path": "voices/rustam-hurt2.wav",
+      "size": 25180,
+      "sha256": "b96a2503aadb6b89f093a42095f45dc72c8843f3bd8cb4b975a432cedef807c4"
+    },
+    {
+      "path": "voices/rustam-secret.wav",
+      "size": 93536,
+      "sha256": "3db65b14f825210cc8cca67784309ebb028c2b0e8daf00c11dfaf1165c0192ce"
+    },
+    {
+      "path": "voices/rustam-super.wav",
+      "size": 79424,
+      "sha256": "68651da10a2a13a51b1fd2e796487cfdb30c2bf80b03915f431b9bbb90ccdccb"
+    },
+    {
+      "path": "voices/rustam-win.wav",
+      "size": 38852,
+      "sha256": "5313818286c2fe1d97bf30608b23789ce9dbf771b71ba18af85cbb3f77619f90"
+    },
+    {
+      "path": "voices/say-combo.ogg",
+      "size": 17079,
+      "sha256": "d44f1f04ad079964b94a0a54289632fcf4086c807a179b3b9066ef226d2066aa"
+    },
+    {
+      "path": "voices/say-fight.ogg",
+      "size": 14444,
+      "sha256": "fc16c61cd474da6c80fffe34fb3bfcee79b754fcc345bd916b0e66a826695e89"
+    },
+    {
+      "path": "voices/say-final_round.ogg",
+      "size": 24529,
+      "sha256": "ae0a2e59669888e6ec93d8b061c91267895a18c29fb5045572cb25e2792bdc90"
+    },
+    {
+      "path": "voices/say-flawless_victory.ogg",
+      "size": 24628,
+      "sha256": "70d80e1bdd30649edd17419e6f8cddc9c69694b4c9a4890d132e40c65bc91a5b"
+    },
+    {
+      "path": "voices/say-its_a_tie.ogg",
+      "size": 20186,
+      "sha256": "0ef08cd681459052e4173da5f5aa479a77040d9e1ce38c8e09f9f9ca0a806989"
+    },
+    {
+      "path": "voices/say-multi_kill.ogg",
+      "size": 19452,
+      "sha256": "bf5439f1077424c593d8908220aaed2e2bbe9fd474cdff5eda5fe3f641b75867"
+    },
+    {
+      "path": "voices/say-prepare_yourself.ogg",
+      "size": 23701,
+      "sha256": "220a1dc842b4ff3ed42d449d1b2ef059c928f55ec0cd56c162bda470ea96938f"
+    },
+    {
+      "path": "voices/say-round_1.ogg",
+      "size": 21527,
+      "sha256": "cb553cdc365409f927a659088ff08a47bcc20a20a4a113ac1a0e8d325b394df7"
+    },
+    {
+      "path": "voices/say-round_2.ogg",
+      "size": 22489,
+      "sha256": "0ab798f390fcdbc58d5062fdac62ded70191ce20a7d459d2c78309ce6912408d"
+    },
+    {
+      "path": "voices/say-time.ogg",
+      "size": 16059,
+      "sha256": "648013cc8f86b0404b2fe23a24c252bf567f7b88ce8305c4580ad50b7b3532eb"
+    },
+    {
+      "path": "voices/say-winner.ogg",
+      "size": 22319,
+      "sha256": "109cf00bedc2dc6579dac8096c9026c66f5946074bf3d1586bc09366b6581357"
+    },
+    {
+      "path": "voices/say-you_lose.ogg",
+      "size": 20539,
+      "sha256": "b21aab4d4897f6d331fc354a4827edd56ab621a2a74dbbffd123e379d2f0c858"
+    },
+    {
+      "path": "voices/say-you_win.ogg",
+      "size": 17233,
+      "sha256": "545b68cd40bc3f91af565b70ea0abcd759ed715edd23e556fa61027374660992"
+    },
+    {
+      "path": "voices/sheru-beat.wav",
+      "size": 403244,
+      "sha256": "1a7b48f22c1116399bfaa85e452e0dcd61aeb482883140d48f440282af0ca407"
+    },
+    {
+      "path": "voices/sheru-chant.mp3",
+      "size": 58139,
+      "sha256": "7ce39dd6f24ee912acf72ea97be2e875f2985c808d70fdbb74a89853b6f34e47"
+    },
+    {
+      "path": "voices/sora-atk0.wav",
+      "size": 64574,
+      "sha256": "38e077d2d80c90145e8bac00570de801c16740bb1491c99de97bfe4383b5f77f"
+    },
+    {
+      "path": "voices/sora-atk1.wav",
+      "size": 71866,
+      "sha256": "69a216663bf891596edc19adf7f9c69fe08610c310a5634123beeeac5f9f24fa"
+    },
+    {
+      "path": "voices/sora-atk2.wav",
+      "size": 71866,
+      "sha256": "4d1056bcebd93b8d7d2b849e94716d9275d4340d930cf7815339758bcca172c0"
+    },
+    {
+      "path": "voices/sora-hurt0.wav",
+      "size": 50728,
+      "sha256": "b3e564ac29084630da9483747bc75baba8bd1fdf9bc9f594d67416ac147475d2"
+    },
+    {
+      "path": "voices/sora-hurt1.wav",
+      "size": 67984,
+      "sha256": "8bea91683584bdf496062be02dc847630b5bf1a77d124c618a442484eb8edbd9"
+    },
+    {
+      "path": "voices/sora-hurt2.wav",
+      "size": 57044,
+      "sha256": "a51edde4798a5e472127a683981277723704db90079d2296f6451c594d2efd3b"
+    },
+    {
+      "path": "voices/sora-secret.wav",
+      "size": 137494,
+      "sha256": "258bd9659eeda3ae26bae56e4c7c14ee69c05ae45ca196bfe52e2660bd6bd9ea"
+    },
+    {
+      "path": "voices/sora-super.wav",
+      "size": 183710,
+      "sha256": "05134e18aa7cf33f2a76eaef7af00ee7caee904cb3c966022f8bff7bb3a8bf8e"
+    },
+    {
+      "path": "voices/sora-win.wav",
+      "size": 117806,
+      "sha256": "58d6e2549bb5686d8a26fc9c9c5b419246eb453a5efb3a747991875dd902eb97"
+    }
+  ]
+}
